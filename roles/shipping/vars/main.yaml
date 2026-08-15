@@ -1,0 +1,11 @@
+# MYSQL_HOST: mysql-{{ env }}.daws84s.cfd
+# MYSQL_ROOT_USER: root
+# MYSQL_ROOT_PASSWORD: RoboShop@1
+# CART_HOST: cart.backend-{{ env }}.daws84s.cfd
+# SHIPPING_HOST: shipping.daws84s.cfd  
+
+MYSQL_HOST: mysql-{{ env }}.kodari.online
+MYSQL_ROOT_USER: root
+MYSQL_ROOT_PASSWORD: RoboShop@1
+CART_HOST: cart.backend-{{ env }}.kodari.online
+SHIPPING_HOST: shipping.kodari.online  

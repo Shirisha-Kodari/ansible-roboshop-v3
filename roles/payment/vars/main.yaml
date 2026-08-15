@@ -1,0 +1,11 @@
+# CART_HOST: cart.backend-{{ env }}.daws84s.cfd
+# USER_HOST: user.backend-{{ env }}.daws84s.cfd
+# RABBITMQ_HOST: rabbitmq-{{ env }}.daws84s.cfd
+# RABBITMQ_USER: roboshop
+# RABBITMQ_PASSWORD: roboshop123 
+
+CART_HOST: cart.backend-{{ env }}.kodari.online
+USER_HOST: user.backend-{{ env }}.kodari.online
+RABBITMQ_HOST: rabbitmq-{{ env }}.kodari.online
+RABBITMQ_USER: roboshop
+RABBITMQ_PASSWORD: roboshop123 

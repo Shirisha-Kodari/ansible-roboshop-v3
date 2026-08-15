@@ -1,0 +1,12 @@
+# CATALOGUE_HOST: catalogue.backend-{{ env }}.daws84s.cfd
+# USER_HOST: user.backend-{{ env }}.daws84s.cfd
+# CART_HOST: cart.backend-{{ env }}.daws84s.cfd 
+# SHIPPING_HOST: shipping.backend-{{ env }}.daws84s.cfd
+# PAYMENT_HOST: payment.backend-{{ env }}.daws84s.cfd
+
+
+CATALOGUE_HOST: catalogue.backend-{{ env }}.kodari.online
+USER_HOST: user.backend-{{ env }}.kodari.online
+CART_HOST: cart.backend-{{ env }}.kodari.online
+SHIPPING_HOST: shipping.backend-{{ env }}.kodari.online
+PAYMENT_HOST: payment.backend-{{ env }}.kodari.online
