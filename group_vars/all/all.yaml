@@ -6,4 +6,4 @@ CATALOGUE_HOST: catalogue.backend-alb-{{ env }}.daws90s.shop
 USER_HOST: user.backend-alb-{{ env }}.daws90s.shop 
 CART_HOST: cart.backend-alb-{{ env }}.daws90s.shop
 SHIPPING_HOST: shipping.backend-alb-{{ env }}.daws90s.shop  
-PAYMENT_HOST: payment.backend-alb-{{ env }}.daws90s.shop         
+PAYMENT_HOST: payment.backend-alb-{{ env }}.daws90s.shop          
